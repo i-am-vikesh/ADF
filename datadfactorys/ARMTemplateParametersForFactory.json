@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "datadfactorys"
+		},
+		"ds_database_password": {
+			"value": ""
+		},
+		"ds_lakehouse_accountKey": {
+			"value": ""
+		},
+		"ds_Rest_properties_typeProperties_url": {
+			"value": "https://pokeapi.co/api/v2/pokemon"
+		},
+		"ds_database_properties_typeProperties_server": {
+			"value": "dfproserve.database.windows.net"
+		},
+		"ds_database_properties_typeProperties_database": {
+			"value": "dfprodb"
+		},
+		"ds_database_properties_typeProperties_userName": {
+			"value": "vikeadmin"
+		},
+		"ds_lakehouse_properties_typeProperties_url": {
+			"value": "https://dfprostorageee.dfs.core.windows.net/"
+		},
+		"Sheduled_properties_Sheduled_parameters_schema": {
+			"value": "source"
+		},
+		"Sheduled_properties_Sheduled_parameters_table": {
+			"value": "Orders"
+		}
+	}
+}
