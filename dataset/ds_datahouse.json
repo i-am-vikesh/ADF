@@ -1,0 +1,13 @@
+{
+	"name": "ds_datahouse",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ds_database",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

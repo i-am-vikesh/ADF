@@ -1,0 +1,13 @@
+{
+	"name": "ls_Rest",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ds_Rest",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "RestResource",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

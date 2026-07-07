@@ -1,0 +1,15 @@
+{
+	"name": "datadfactorys",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "96fa076f-ab18-4afa-bcac-ff10f1c9d64f",
+		"tenantId": "daa8f752-36e2-4a8c-94b6-13f4ed636308"
+	}
+}
